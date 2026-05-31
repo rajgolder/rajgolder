@@ -6,17 +6,10 @@ Hi, I'm Raj 👋
 
 🌱 Currently learning:
 
-Python
-Git & GitHub
-Data Structures & Algorithms
-AI/ML Fundamentals
-
-🛠️ Tools:
-
-Python
-Git
-GitHub
-VS Code
+•Python
+•Git & GitHub
+•Data Structures & Algorithms
+•AI/ML Fundamentals
 
 🎯 Goal:
 Build real-world AI/ML projects and continuously improve my computer science skills.
