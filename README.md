@@ -1,15 +1,17 @@
-Hi, I'm Raj 👋
+# Hi, I'm Raj 👋
+B.Tech CSE (AI/ML) student at MATs University (2026-2030), Raipur, India.
+I build small, well-documented projects to learn how AI and software actually work.
 
-🎓 First-year B.Tech CSE (AI/ML) student
+## 🔭 Right now
+- Building: <your current project, linked>
+- Studying: CS50P · DSA in Python · ML foundations
 
-💡 Interested in Artificial Intelligence, Machine Learning, and Software Development
+## 🛠 Featured projects
+- [project-1](link): one line on what it does + tech
+- [project-2](link): one line on what it does + tech
 
-🌱 Currently learning:
+## ✅ Completed
+- CS50x (Harvard, 2026): [final project](link)
 
-•Python
-•Git & GitHub
-•Data Structures & Algorithms
-•AI/ML Fundamentals
-
-🎯 Goal:
-Build real-world AI/ML projects and continuously improve my computer science skills.
+## 📫 Reach me
+LinkedIn · Email · Instagram
